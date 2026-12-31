@@ -176,38 +176,3 @@
   }
 }
 
-/* Apple logo sizing and alignment */
-.company-heading {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-
-.company-logo {
-  width: 32px;
-  height: 32px;
-  object-fit: contain;
-  flex-shrink: 0;
-}
-
-.apple-logo-bg {
-  width: 32px;
-  height: 32px;
-  min-width: 32px;
-  border-radius: 50%;
-  background: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.apple-logo-bg img {
-  width: 19px;
-  height: 19px;
-  max-width: 19px;
-  max-height: 19px;
-  object-fit: contain;
-  display: block;
-}
-
