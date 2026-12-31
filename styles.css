@@ -147,16 +147,16 @@
   font-size: 12px;
 }
 
-/* Company logos in experience section */
+/* Small company logos beside experience details */
 .company-heading {
   display: flex;
   align-items: center;
-  gap: 22px;
+  gap: 14px;
 }
 
 .company-logo {
-  width: 65px;
-  height: 65px;
+  width: 32px;
+  height: 32px;
   object-fit: contain;
   flex-shrink: 0;
 }
@@ -166,12 +166,12 @@
 }
 
 @media (max-width: 600px) {
-  .company-heading {
-    gap: 14px;
+  .company-logo {
+    width: 25px;
+    height: 25px;
   }
 
-  .company-logo {
-    width: 45px;
-    height: 45px;
+  .company-heading {
+    gap: 10px;
   }
 }
