@@ -61,3 +61,88 @@
   font-weight: 700;
   margin-top: 18px;
 }
+
+
+/* Animated DAC schematic */
+.dac-schematic {
+  width: 100%;
+  height: 230px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 8px;
+}
+
+.dac-schematic svg {
+  width: 100%;
+  max-width: 600px;
+  height: 100%;
+  overflow: visible;
+}
+
+.dac-labels {
+  fill: #d8e3ed;
+  font-family: 'DM Mono', monospace;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.dac-wires path {
+  fill: none;
+  stroke: #5ce1d0;
+  stroke-width: 2;
+  opacity: 0.75;
+}
+
+.dac-wires circle {
+  fill: #101923;
+  stroke: #5ce1d0;
+  stroke-width: 2;
+}
+
+.dac-block {
+  fill: rgba(92, 225, 208, 0.07);
+  stroke: url(#dacGlow);
+  stroke-width: 2.5;
+  filter: drop-shadow(0 0 8px rgba(92, 225, 208, 0.25));
+}
+
+.dac-block-label {
+  fill: #eaf5fa;
+  font-family: 'Manrope', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.dac-block-sub {
+  fill: #8b7cff;
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.dac-output {
+  stroke: #5ce1d0;
+  stroke-width: 2.5;
+  fill: none;
+}
+
+.dac-arrow {
+  stroke: #5ce1d0;
+  stroke-width: 2.5;
+  fill: none;
+}
+
+.dac-output-node {
+  fill: #101923;
+  stroke: #5ce1d0;
+  stroke-width: 2.5;
+}
+
+.dac-pulses circle {
+  filter: drop-shadow(0 0 5px #5ce1d0);
+}
+
+.output-label {
+  font-size: 12px;
+}

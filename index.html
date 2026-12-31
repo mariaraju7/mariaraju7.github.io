@@ -107,11 +107,96 @@
       <div class="section-heading"><h2>My Projects <br><em></em></h2><p></p></div>
       <div class="project-grid">
         <article class="project-card project-feature">
-          <div class="project-visual dac-visual">
-            <div class="visual-topline"><span>PROJECT_001</span><span>45 NM CMOS</span></div>
-            <div class="wave-area"><div class="wave-label">DAC OUTPUT / 1 GS/s</div><svg viewBox="0 0 600 180" preserveAspectRatio="none" aria-label="Illustrative stepped DAC waveform"><path class="wave-grid" d="M0 30H600M0 75H600M0 120H600M0 165H600M50 0V180M150 0V180M250 0V180M350 0V180M450 0V180M550 0V180"/><path class="wave-line" d="M0 142H48V124H95V104H143V84H190V66H238V45H285V27H333V45H380V66H428V84H475V104H523V124H570V142H600"/></svg></div>
-            <div class="visual-bottomline"><span>6-BIT CURRENT-STEERING</span><span>INL / DNL &lt; 0.5 LSB</span></div>
+                  
+        <div class="project-visual dac-visual">
+          <div class="visual-topline">
+            <span>PROJECT_001</span>
+            <span>45 NM CMOS</span>
           </div>
+
+          <div class="dac-schematic">
+            <svg viewBox="0 0 600 240" role="img"
+                aria-label="Animated six-bit digital-to-analog converter schematic">
+              <defs>
+                <linearGradient id="dacGlow" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#5ce1d0"/>
+                  <stop offset="100%" stop-color="#8b7cff"/>
+                </linearGradient>
+              </defs>
+
+              <!-- Digital input labels -->
+              <g class="dac-labels">
+                <text x="35" y="67">b₁</text>
+                <text x="35" y="99">b₂</text>
+                <text x="35" y="131">b₃</text>
+                <text x="35" y="163">⋮</text>
+                <text x="35" y="195">b₆</text>
+                <text x="35" y="25">DIGITAL</text>
+                <text x="35" y="42">INPUT</text>
+              </g>
+
+              <!-- Input wires -->
+              <g class="dac-wires">
+                <path d="M75 62 H235 M75 94 H235 M75 126 H235 M75 190 H235"/>
+                <circle cx="75" cy="62" r="5"/>
+                <circle cx="75" cy="94" r="5"/>
+                <circle cx="75" cy="126" r="5"/>
+                <circle cx="75" cy="190" r="5"/>
+              </g>
+
+              <!-- Animated digital signal pulses -->
+              <g class="dac-pulses">
+                <circle r="5" fill="#5ce1d0">
+                  <animateMotion dur="1.8s" repeatCount="indefinite"
+                    path="M75 62 H235"/>
+                </circle>
+                <circle r="5" fill="#8b7cff">
+                  <animateMotion dur="1.8s" begin=".3s" repeatCount="indefinite"
+                    path="M75 94 H235"/>
+                </circle>
+                <circle r="5" fill="#5ce1d0">
+                  <animateMotion dur="1.8s" begin=".6s" repeatCount="indefinite"
+                    path="M75 126 H235"/>
+                </circle>
+                <circle r="5" fill="#8b7cff">
+                  <animateMotion dur="1.8s" begin=".9s" repeatCount="indefinite"
+                    path="M75 190 H235"/>
+                </circle>
+              </g>
+
+              <!-- DAC converter block -->
+              <path class="dac-block"
+                d="M235 42 H390 L475 126 L390 210 H235 Z"/>
+
+              <text class="dac-block-label" x="342" y="119"
+                text-anchor="middle">DAC</text>
+              <text class="dac-block-sub" x="342" y="143"
+                text-anchor="middle">6-BIT CONVERTER</text>
+
+              <!-- Analog output -->
+              <path class="dac-output" d="M475 126 H535"/>
+              <path class="dac-arrow" d="M526 118 L537 126 L526 134"/>
+
+              <circle class="dac-output-node" cx="475" cy="126" r="6"/>
+
+              <circle r="5" fill="#5ce1d0">
+                <animateMotion dur="1.8s" repeatCount="indefinite"
+                  path="M475 126 H535"/>
+              </circle>
+
+              <g class="dac-labels output-label">
+                <text x="545" y="115">ANALOG</text>
+                <text x="545" y="137">OUTPUT</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="visual-bottomline">
+            <span>6-BIT CURRENT-STEERING</span>
+            <span>INL / DNL &lt; 0.5 LSB</span>
+          </div>
+        </div>
+
           <div class="project-content"><div class="project-type">MIXED-SIGNAL IC DESIGN</div><h3>6-Bit High-Speed DAC</h3><p>Designed and simulated a 6-bit, 1 GS/s digital-to-analog converter in 45 nm GPDK CMOS using Cadence Virtuoso and Spectre.</p><ul><li>Implemented a current-steering architecture to support high speed, linearity, and reduced glitching.</li><li>Measured power, INL, and DNL below 0.5 LSB across a 0–1 V output range; plotted the reconstructed sine wave.</li></ul><div class="project-tools"><span>Cadence Virtuoso</span><span>Spectre</span><span>CMOS</span></div></div>
         </article>
         <article class="project-card">
