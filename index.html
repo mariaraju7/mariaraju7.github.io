@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -13,12 +14,17 @@
   <script defer src="script.js"></script>
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
   <header class="header">
     <a class="logo" href="#home" aria-label="Maria Raju home">My Portfolio<span>.</span></a>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
     <nav class="nav" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
       <a class="nav-cta" href="#contact">Contact <span>↗</span></a>
     </nav>
   </header>
@@ -33,198 +39,271 @@
           <a class="btn btn-primary" href="#projects">Explore my work <span>↓</span></a>
           <a class="btn btn-quiet" href="mailto:mar2002raj@gmail.com">Get in touch <span>↗</span></a>
         </div>
-        <div class="hero-foot"><span>UCSB · B.S. + M.S. ECE</span><span class="foot-rule"></span><span>HARDWARE × SOFTWARE</span></div>
+        <div class="hero-foot">
+          <span>UCSB · B.S. + M.S. ECE</span>
+          <span class="foot-rule"></span>
+          <span>HARDWARE × SOFTWARE</span>
+        </div>
       </div>
+
       <div class="hero-visual" aria-label="Abstract circuit-inspired graphic">
         <div class="visual-grid"></div>
         <svg class="circuit" viewBox="0 0 540 540" role="img" aria-label="Abstract connected circuit paths">
-          <defs><linearGradient id="lineGlow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ce1d0"/><stop offset="1" stop-color="#8b7cff"/></linearGradient></defs>
-          <circle cx="270" cy="270" r="184" class="ring ring-outer"/><circle cx="270" cy="270" r="132" class="ring ring-inner"/>
+          <defs>
+            <linearGradient id="lineGlow" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#5ce1d0"/>
+              <stop offset="1" stop-color="#8b7cff"/>
+            </linearGradient>
+          </defs>
+          <circle cx="270" cy="270" r="184" class="ring ring-outer"/>
+          <circle cx="270" cy="270" r="132" class="ring ring-inner"/>
           <path d="M270 86V30H370 M454 270h54v-70 M270 454v54h-86 M86 270H30v70 M400 140l58-58 M140 400l-58 58 M400 400l58 58 M140 140L82 82" class="trace"/>
           <path d="M270 138v-42 M402 270h42 M270 402v42 M138 270H96" class="trace trace-short"/>
-          <circle cx="270" cy="270" r="78" class="core-ring"/><circle cx="270" cy="270" r="56" class="core-fill"/>
-          <text x="270" y="264" text-anchor="middle" class="core-text">ECE</text><text x="270" y="289" text-anchor="middle" class="core-sub">SYSTEMS THINKING</text>
-          <g class="dots"><circle cx="370" cy="30" r="5"/><circle cx="508" cy="200" r="5"/><circle cx="184" cy="508" r="5"/><circle cx="30" cy="340" r="5"/><circle cx="458" cy="82" r="5"/><circle cx="82" cy="458" r="5"/></g>
+          <circle cx="270" cy="270" r="78" class="core-ring"/>
+          <circle cx="270" cy="270" r="56" class="core-fill"/>
+          <text x="270" y="264" text-anchor="middle" class="core-text">ECE</text>
+          <text x="270" y="289" text-anchor="middle" class="core-sub">SYSTEMS THINKING</text>
+          <g class="dots">
+            <circle cx="370" cy="30" r="5"/>
+            <circle cx="508" cy="200" r="5"/>
+            <circle cx="184" cy="508" r="5"/>
+            <circle cx="30" cy="340" r="5"/>
+            <circle cx="458" cy="82" r="5"/>
+            <circle cx="82" cy="458" r="5"/>
+          </g>
         </svg>
-        <div class="visual-tag tag-top">01 / ANALYZE</div><div class="visual-tag tag-right">02 / DESIGN</div><div class="visual-tag tag-bottom">03 / VALIDATE</div>
+        <div class="visual-tag tag-top">01 / ANALYZE</div>
+        <div class="visual-tag tag-right">02 / DESIGN</div>
+        <div class="visual-tag tag-bottom">03 / VALIDATE</div>
       </div>
+
       <a class="scroll" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
     </section>
 
     <section class="section wrap" id="about">
-  <div class="section-label">01 <span>/</span> ABOUT</div>
+      <div class="section-label">01 <span>/</span> ABOUT</div>
 
-  <div class="education">
-    <div class="mini-label">EDUCATION</div>
-
-    <div class="school">
-      <strong>University of California, Santa Barbara</strong>
-      <span>M.S. Electrical & Computer Engineering · Graduated: December 2025</span>
-      <span>B.S. Electrical Engineering · Graduated: June 2024</span>
-      <span class="gpa">GPA 3.8 / 4.00</span>
-    </div>
-  </div>
-</section>
-
+      <div class="education">
+        <div class="mini-label">EDUCATION</div>
+        <div class="school">
+          <strong>University of California, Santa Barbara</strong>
+          <span>M.S. Electrical & Computer Engineering · Graduated: December 2025</span>
+          <span>B.S. Electrical Engineering · Graduated: June 2024</span>
+          <span class="gpa">GPA 3.8 / 4.00</span>
+        </div>
+      </div>
+    </section>
 
     <section class="section section-dark" id="experience">
       <div class="wrap">
         <div class="section-label">02 <span>/</span> EXPERIENCE</div>
+
         <div class="timeline">
+
+          <!-- KEYSIGHT -->
           <article class="role">
             <div class="role-date">JAN 2026 — PRESENT</div>
+
             <div class="role-main">
               <div class="role-top">
                 <div class="company-heading">
-                  <img src="/images.jpeg" alt="Keysight" class="company-logo">
+                  <img src="images.jpeg" alt="Keysight" class="company-logo">
                   <div>
                     <h3>Hardware Engineer — R&D / NPI</h3>
                     <p class="company">Keysight Technologies <span>·</span> Santa Rosa, CA</p>
                   </div>
                 </div>
                 <span class="role-index">01</span>
-              </div>        <ul>
+              </div>
+
+              <ul>
                 <li>Performed RF simulations in <b>Keysight ADS</b> to analyze S-parameters across a 16-port PXI vector network analyzer system and frequency extenders, determining maximum allowable input power to prevent receiver saturation.</li>
                 <li>Designed a power supply evaluation board in <b>Siemens Xpedition</b>, including schematic capture and PCB layout to interface the analyzer power supply with its motherboard; characterized power rails using an oscilloscope.</li>
                 <li>Redesigned a network analyzer doubler bias board, running transient simulations in <b>LTspice</b> and implementing schematic and PCB layout changes.</li>
                 <li>Developed an automated mechanical attenuator validation plan using <b>Python, SCPI, and OpenTAP</b>, testing all stages with a PNA and oscilloscope.</li>
                 <li>Defined PCB and interconnect requirements for signal integrity, including materials, stack-ups, vias, connectors, and cabling.</li>
               </ul>
-              <div class="tags"><span>RF SIMULATION</span><span>PCB DESIGN</span><span>PYTHON</span><span>TEST AUTOMATION</span></div>
+
+              <div class="tags">
+                <span>RF SIMULATION</span>
+                <span>PCB DESIGN</span>
+                <span>PYTHON</span>
+                <span>TEST AUTOMATION</span>
+              </div>
             </div>
           </article>
+
+          <!-- APPLE -->
           <article class="role">
             <div class="role-date">JUN 2025 — SEP 2025</div>
+
             <div class="role-main">
               <div class="role-top">
                 <div class="company-heading">
-                  <img src="/apple.png" alt="Apple" class="company-logo">
+                  <div class="company-logo apple-logo-bg">
+                    <img src="/apple.png" alt="Apple logo">
+                  </div>
                   <div>
                     <h3>Hardware Technology Engineering Intern</h3>
-                    <p class="company">Apple <span>·</span> Cupertino, CA
+                    <p class="company">
+                      Apple <span>·</span> Cupertino, CA
                       <span class="team">ANALOG / MIXED-SIGNAL VALIDATION</span>
                     </p>
                   </div>
                 </div>
                 <span class="role-index">02</span>
               </div>
-              </div>              <ul>
+
+              <ul>
                 <li>Performed bring-up, validation, and characterization of <b>DAC IP</b> in Apple SoCs, using one-tone and two-tone tests to evaluate linearity, distortion, and dynamic range.</li>
                 <li>Developed Python libraries to automate spectrum analyzer measurements and post-processing, reducing test time and calculating SNR, SNDR, SFDR, THD, and IM2/IM3.</li>
                 <li>Enabled transceiver-chain Power Supply Noise Cancellation (PSNC) testing, measuring current with an SMU and comparing on/off behavior across frequency, amplitude, and three temperature conditions.</li>
                 <li>Collaborated with IC design and software teams to debug issues and ensure measurements met specifications.</li>
               </ul>
-              <div class="tags"><span>DAC VALIDATION</span><span>PYTHON AUTOMATION</span><span>AMS</span><span>CHARACTERIZATION</span></div>
+
+              <div class="tags">
+                <span>DAC VALIDATION</span>
+                <span>PYTHON AUTOMATION</span>
+                <span>AMS</span>
+                <span>CHARACTERIZATION</span>
+              </div>
             </div>
           </article>
+
         </div>
       </div>
     </section>
 
     <section class="section wrap" id="projects">
       <div class="section-label">03 <span>/</span> SELECTED PROJECTS</div>
-      <div class="section-heading"><h2>My Projects <br><em></em></h2><p></p></div>
+      <div class="section-heading">
+        <h2>My Projects <br><em></em></h2>
+        <p></p>
+      </div>
+
       <div class="project-grid">
         <article class="project-card project-feature">
-                  
-        <div class="project-visual dac-visual">
-          <div class="visual-topline">
-            <span>PROJECT_001</span>
-            <span>45 NM CMOS</span>
-          </div>
+          <div class="project-visual dac-visual">
+            <div class="visual-topline">
+              <span>PROJECT_001</span>
+              <span>45 NM CMOS</span>
+            </div>
 
-          <div class="dac-schematic">
-            <svg viewBox="0 0 600 240" role="img"
-                aria-label="Animated six-bit digital-to-analog converter schematic">
-              <defs>
-                <linearGradient id="dacGlow" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stop-color="#5ce1d0"/>
-                  <stop offset="100%" stop-color="#8b7cff"/>
-                </linearGradient>
-              </defs>
+            <div class="dac-schematic">
+              <svg viewBox="0 0 600 240" role="img" aria-label="Animated six-bit digital-to-analog converter schematic">
+                <defs>
+                  <linearGradient id="dacGlow" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#5ce1d0"/>
+                    <stop offset="100%" stop-color="#8b7cff"/>
+                  </linearGradient>
+                </defs>
 
-              <!-- Digital input labels -->
-              <g class="dac-labels">
-                <text x="35" y="67">b₁</text>
-                <text x="35" y="99">b₂</text>
-                <text x="35" y="131">b₃</text>
-                <text x="35" y="163">⋮</text>
-                <text x="35" y="195">b₆</text>
-                <text x="35" y="25">DIGITAL</text>
-                <text x="35" y="42">INPUT</text>
-              </g>
+                <g class="dac-labels">
+                  <text x="35" y="67">b₁</text>
+                  <text x="35" y="99">b₂</text>
+                  <text x="35" y="131">b₃</text>
+                  <text x="35" y="163">⋮</text>
+                  <text x="35" y="195">b₆</text>
+                  <text x="35" y="25">DIGITAL</text>
+                  <text x="35" y="42">INPUT</text>
+                </g>
 
-              <!-- Input wires -->
-              <g class="dac-wires">
-                <path d="M75 62 H235 M75 94 H235 M75 126 H235 M75 190 H235"/>
-                <circle cx="75" cy="62" r="5"/>
-                <circle cx="75" cy="94" r="5"/>
-                <circle cx="75" cy="126" r="5"/>
-                <circle cx="75" cy="190" r="5"/>
-              </g>
+                <g class="dac-wires">
+                  <path d="M75 62 H235 M75 94 H235 M75 126 H235 M75 190 H235"/>
+                  <circle cx="75" cy="62" r="5"/>
+                  <circle cx="75" cy="94" r="5"/>
+                  <circle cx="75" cy="126" r="5"/>
+                  <circle cx="75" cy="190" r="5"/>
+                </g>
 
-              <!-- Animated digital signal pulses -->
-              <g class="dac-pulses">
+                <g class="dac-pulses">
+                  <circle r="5" fill="#5ce1d0">
+                    <animateMotion dur="1.8s" repeatCount="indefinite" path="M75 62 H235"/>
+                  </circle>
+                  <circle r="5" fill="#8b7cff">
+                    <animateMotion dur="1.8s" begin=".3s" repeatCount="indefinite" path="M75 94 H235"/>
+                  </circle>
+                  <circle r="5" fill="#5ce1d0">
+                    <animateMotion dur="1.8s" begin=".6s" repeatCount="indefinite" path="M75 126 H235"/>
+                  </circle>
+                  <circle r="5" fill="#8b7cff">
+                    <animateMotion dur="1.8s" begin=".9s" repeatCount="indefinite" path="M75 190 H235"/>
+                  </circle>
+                </g>
+
+                <path class="dac-block" d="M235 42 H390 L475 126 L390 210 H235 Z"/>
+
+                <text class="dac-block-label" x="342" y="119" text-anchor="middle">DAC</text>
+                <text class="dac-block-sub" x="342" y="143" text-anchor="middle">6-BIT CONVERTER</text>
+
+                <path class="dac-output" d="M475 126 H535"/>
+                <path class="dac-arrow" d="M526 118 L537 126 L526 134"/>
+                <circle class="dac-output-node" cx="475" cy="126" r="6"/>
+
                 <circle r="5" fill="#5ce1d0">
-                  <animateMotion dur="1.8s" repeatCount="indefinite"
-                    path="M75 62 H235"/>
+                  <animateMotion dur="1.8s" repeatCount="indefinite" path="M475 126 H535"/>
                 </circle>
-                <circle r="5" fill="#8b7cff">
-                  <animateMotion dur="1.8s" begin=".3s" repeatCount="indefinite"
-                    path="M75 94 H235"/>
-                </circle>
-                <circle r="5" fill="#5ce1d0">
-                  <animateMotion dur="1.8s" begin=".6s" repeatCount="indefinite"
-                    path="M75 126 H235"/>
-                </circle>
-                <circle r="5" fill="#8b7cff">
-                  <animateMotion dur="1.8s" begin=".9s" repeatCount="indefinite"
-                    path="M75 190 H235"/>
-                </circle>
-              </g>
 
-              <!-- DAC converter block -->
-              <path class="dac-block"
-                d="M235 42 H390 L475 126 L390 210 H235 Z"/>
+                <g class="dac-labels output-label">
+                  <text x="545" y="115">ANALOG</text>
+                  <text x="545" y="137">OUTPUT</text>
+                </g>
+              </svg>
+            </div>
 
-              <text class="dac-block-label" x="342" y="119"
-                text-anchor="middle">DAC</text>
-              <text class="dac-block-sub" x="342" y="143"
-                text-anchor="middle">6-BIT CONVERTER</text>
-
-              <!-- Analog output -->
-              <path class="dac-output" d="M475 126 H535"/>
-              <path class="dac-arrow" d="M526 118 L537 126 L526 134"/>
-
-              <circle class="dac-output-node" cx="475" cy="126" r="6"/>
-
-              <circle r="5" fill="#5ce1d0">
-                <animateMotion dur="1.8s" repeatCount="indefinite"
-                  path="M475 126 H535"/>
-              </circle>
-
-              <g class="dac-labels output-label">
-                <text x="545" y="115">ANALOG</text>
-                <text x="545" y="137">OUTPUT</text>
-              </g>
-            </svg>
+            <div class="visual-bottomline">
+              <span>6-BIT CURRENT-STEERING</span>
+              <span>INL / DNL &lt; 0.5 LSB</span>
+            </div>
           </div>
 
-          <div class="visual-bottomline">
-            <span>6-BIT CURRENT-STEERING</span>
-            <span>INL / DNL &lt; 0.5 LSB</span>
+          <div class="project-content">
+            <div class="project-type">MIXED-SIGNAL IC DESIGN</div>
+            <h3>6-Bit High-Speed DAC</h3>
+            <p>Designed and simulated a 6-bit, 1 GS/s digital-to-analog converter in 45 nm GPDK CMOS using Cadence Virtuoso and Spectre.</p>
+            <ul>
+              <li>Implemented a current-steering architecture to support high speed, linearity, and reduced glitching.</li>
+              <li>Measured power, INL, and DNL below 0.5 LSB across a 0–1 V output range; plotted the reconstructed sine wave.</li>
+            </ul>
+            <div class="project-tools">
+              <span>Cadence Virtuoso</span>
+              <span>Spectre</span>
+              <span>CMOS</span>
+            </div>
           </div>
-        </div>
-
-          <div class="project-content"><div class="project-type">MIXED-SIGNAL IC DESIGN</div><h3>6-Bit High-Speed DAC</h3><p>Designed and simulated a 6-bit, 1 GS/s digital-to-analog converter in 45 nm GPDK CMOS using Cadence Virtuoso and Spectre.</p><ul><li>Implemented a current-steering architecture to support high speed, linearity, and reduced glitching.</li><li>Measured power, INL, and DNL below 0.5 LSB across a 0–1 V output range; plotted the reconstructed sine wave.</li></ul><div class="project-tools"><span>Cadence Virtuoso</span><span>Spectre</span><span>CMOS</span></div></div>
         </article>
+
         <article class="project-card">
           <div class="project-visual lna-visual">
-            <div class="visual-topline"><span>PROJECT_002</span><span>28 GHZ</span></div>
-            <div class="rf-chip"><div class="chip-lines"></div><div class="chip-center">LNA<small>RF FRONT END</small></div><span class="chip-pin p1"></span><span class="chip-pin p2"></span><span class="chip-pin p3"></span><span class="chip-pin p4"></span></div>
-            <div class="visual-bottomline"><span>LOW NOISE AMPLIFIER</span><span>130 NM</span></div>
+            <div class="visual-topline">
+              <span>PROJECT_002</span>
+              <span>28 GHZ</span>
+            </div>
+            <div class="rf-chip">
+              <div class="chip-lines"></div>
+              <div class="chip-center">LNA<small>RF FRONT END</small></div>
+              <span class="chip-pin p1"></span>
+              <span class="chip-pin p2"></span>
+              <span class="chip-pin p3"></span>
+              <span class="chip-pin p4"></span>
+            </div>
+            <div class="visual-bottomline">
+              <span>LOW NOISE AMPLIFIER</span>
+              <span>130 NM</span>
+            </div>
           </div>
-          <div class="project-content"><div class="project-type">RF CIRCUIT DESIGN</div><h3>28 GHz Low Noise Amplifier</h3><p>Designed a low-noise amplifier in Keysight ADS using the GlobalFoundries 8XP 130 nm PDK for a satellite communications receiver.</p><p>Simulated gain, noise figure, linearity (IIP3/OIP3), S-parameters, and impedance matching.</p><div class="project-tools"><span>Keysight ADS</span><span>GF 8XP</span><span>S-Parameters</span></div></div>
+
+          <div class="project-content">
+            <div class="project-type">RF CIRCUIT DESIGN</div>
+            <h3>28 GHz Low Noise Amplifier</h3>
+            <p>Designed a low-noise amplifier in Keysight ADS using the GlobalFoundries 8XP 130 nm PDK for a satellite communications receiver.</p>
+            <p>Simulated gain, noise figure, linearity (IIP3/OIP3), S-parameters, and impedance matching.</p>
+            <div class="project-tools">
+              <span>Keysight ADS</span>
+              <span>GF 8XP</span>
+              <span>S-Parameters</span>
+            </div>
+          </div>
         </article>
       </div>
     </section>
@@ -232,12 +311,41 @@
     <section class="section skills-section" id="skills">
       <div class="wrap">
         <div class="section-label">04 <span>/</span> TOOLKIT</div>
-        <div class="skills-layout"><div><h2>Skills<br><em></em></h2><p class="skills-intro"></p></div>
+
+        <div class="skills-layout">
+          <div>
+            <h2>Skills<br><em></em></h2>
+            <p class="skills-intro"></p>
+          </div>
+
           <div class="skill-groups">
-            <div class="skill-group"><h3>PROGRAMMING & AUTOMATION</h3><div class="skill-list"><span>Python</span><span>C</span><span>C++</span><span>Verilog</span><span>SCPI</span><span>OpenTAP</span><span>LabVIEW</span></div></div>
-            <div class="skill-group"><h3>DESIGN & SIMULATION</h3><div class="skill-list"><span>Keysight ADS</span><span>Cadence</span><span>LTspice</span><span>HSPICE</span><span>Siemens Xpedition</span><span>Altium</span><span>KiCad</span></div></div>
-            <div class="skill-group"><h3>MEASUREMENT & LAB</h3><div class="skill-list"><span>Oscilloscopes</span><span>Signal Generators</span><span>Spectrum Analyzers</span><span>Network Analyzers</span><span>TDR</span><span>Soldering</span><span>Cleanroom / Fabrication</span></div></div>
-            <div class="skill-group"><h3>ENGINEERING DOMAINS</h3><div class="skill-list"><span>RF Systems</span><span>Signal Integrity</span><span>Analog / Mixed-Signal</span><span>Semiconductors</span><span>PCB Design</span><span>Embedded Systems</span><span>Test Automation</span></div></div>
+            <div class="skill-group">
+              <h3>PROGRAMMING & AUTOMATION</h3>
+              <div class="skill-list">
+                <span>Python</span><span>C</span><span>C++</span><span>Verilog</span><span>SCPI</span><span>OpenTAP</span><span>LabVIEW</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h3>DESIGN & SIMULATION</h3>
+              <div class="skill-list">
+                <span>Keysight ADS</span><span>Cadence</span><span>LTspice</span><span>HSPICE</span><span>Siemens Xpedition</span><span>Altium</span><span>KiCad</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h3>MEASUREMENT & LAB</h3>
+              <div class="skill-list">
+                <span>Oscilloscopes</span><span>Signal Generators</span><span>Spectrum Analyzers</span><span>Network Analyzers</span><span>TDR</span><span>Soldering</span><span>Cleanroom / Fabrication</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h3>ENGINEERING DOMAINS</h3>
+              <div class="skill-list">
+                <span>RF Systems</span><span>Signal Integrity</span><span>Analog / Mixed-Signal</span><span>Semiconductors</span><span>PCB Design</span><span>Embedded Systems</span><span>Test Automation</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -245,8 +353,25 @@
 
     <section class="contact-section wrap" id="contact">
       <div class="section-label">05 <span>/</span> CONTACT</div>
-      <div class="contact-panel"><div><p class="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</p><h2>Let's<br><em>connect</em></h2></div><div class="contact-actions"><a class="btn btn-primary" href="mailto:mar2002raj@gmail.com">Email me <span>↗</span></a><a href="https://www.linkedin.com/in/maria-raju/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a href="https://github.com/mariaraju7" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></div></div>
-      <footer><a class="logo" href="#home">Maria Raju<span>.</span></a><span>DESIGNED & BUILT BY MARIA RAJU</span><a href="#home">BACK TO TOP ↑</a><span>© <span id="year"></span></span></footer>
+
+      <div class="contact-panel">
+        <div>
+          <p class="eyebrow">HAVE A PROJECT OR OPPORTUNITY?</p>
+          <h2>Let's<br><em>connect</em></h2>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:mar2002raj@gmail.com">Email me <span>↗</span></a>
+          <a href="https://www.linkedin.com/in/maria-raju/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
+          <a href="https://github.com/mariaraju7" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+        </div>
+      </div>
+
+      <footer>
+        <a class="logo" href="#home">Maria Raju<span>.</span></a>
+        <span>DESIGNED & BUILT BY MARIA RAJU</span>
+        <a href="#home">BACK TO TOP ↑</a>
+        <span>© <span id="year"></span></span>
+      </footer>
     </section>
   </main>
 </body>
