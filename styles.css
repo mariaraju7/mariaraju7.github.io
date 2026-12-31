@@ -176,20 +176,3 @@
   }
 }
 
-/* White circle behind Apple logo */
-.apple-logo-bg {
-  width: 32px;
-  height: 32px;
-  background: white;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.apple-logo-bg img {
-  width: 19px;
-  height: 19px;
-  object-fit: contain;
-}
